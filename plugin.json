@@ -1,0 +1,17 @@
+{
+  "name": "deadlock-builds",
+  "displayName": "Deadlock Builds",
+  "version": "1.0.0",
+  "description": "Encode, decode, validate, and look up Valve Deadlock hero builds and KLUv clipboard share codes from live game data.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "nowonderwhyy",
+    "url": "https://github.com/nowonderwhyy"
+  },
+  "repository": "https://github.com/nowonderwhyy/deadlock-builds",
+  "suggestedPrompts": [
+    "Design a unique 12-slot Deadlock build and generate a KLUv paste code",
+    "Decode and audit a Deadlock KLUv build clipboard string",
+    "Fetch a published Deadlock build by Build ID and convert it to a KLUv paste code"
+  ]
+}

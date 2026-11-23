@@ -1,0 +1,4933 @@
+{
+  "schema_version": 1,
+  "generated_at": 1795405035,
+  "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Deadlock\\game\\citadel",
+  "heroes": [
+    {
+      "id": 1,
+      "key": "hero_inferno",
+      "name": "Infernus",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_incendiary_projectile",
+          "id": 491391007,
+          "name": "Napalm"
+        },
+        {
+          "slot": 2,
+          "key": "ability_flame_dash",
+          "id": 3516947824,
+          "name": "Flame Dash"
+        },
+        {
+          "slot": 3,
+          "key": "ability_afterburn",
+          "id": 1593133799,
+          "name": "Afterburn"
+        },
+        {
+          "slot": 4,
+          "key": "ability_fire_bomb",
+          "id": 1142270357,
+          "name": "Concussive Combustion"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "key": "hero_gigawatt",
+      "name": "Seven",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "citadel_ability_lightning_ball",
+          "id": 1065103387,
+          "name": "Lightning Ball"
+        },
+        {
+          "slot": 2,
+          "key": "citadel_ability_static_charge",
+          "id": 1074714947,
+          "name": "Static Charge"
+        },
+        {
+          "slot": 3,
+          "key": "ability_power_surge",
+          "id": 539192269,
+          "name": "Power Surge"
+        },
+        {
+          "slot": 4,
+          "key": "citadel_ability_storm_cloud",
+          "id": 2061574352,
+          "name": "Storm Cloud"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "key": "hero_hornet",
+      "name": "Vindicta",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "citadel_ability_hornet_chain",
+          "id": 537527508,
+          "name": "Stake"
+        },
+        {
+          "slot": 2,
+          "key": "citadel_ability_hornet_leap",
+          "id": 1796564033,
+          "name": "Flight"
+        },
+        {
+          "slot": 3,
+          "key": "citadel_ability_hornet_sting",
+          "id": 2048438176,
+          "name": "Crow Familiar"
+        },
+        {
+          "slot": 4,
+          "key": "citadel_ability_hornet_snipe",
+          "id": 775377419,
+          "name": "Assassinate"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "key": "hero_ghost",
+      "name": "Lady Geist",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_blood_bomb",
+          "id": 715325746,
+          "name": "Essence Bomb"
+        },
+        {
+          "slot": 2,
+          "key": "ability_life_drain",
+          "id": 218284420,
+          "name": "Life Drain"
+        },
+        {
+          "slot": 3,
+          "key": "ability_blood_shards",
+          "id": 3230530872,
+          "name": "Malice"
+        },
+        {
+          "slot": 4,
+          "key": "ability_health_swap",
+          "id": 1307289689,
+          "name": "Soul Exchange"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "key": "hero_atlas",
+      "name": "Abrams",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "citadel_ability_bull_heal",
+          "id": 4072270083,
+          "name": "Siphon Life"
+        },
+        {
+          "slot": 2,
+          "key": "citadel_ability_bull_charge",
+          "id": 2824119765,
+          "name": "Shoulder Charge"
+        },
+        {
+          "slot": 3,
+          "key": "citadel_ability_passive_beefy",
+          "id": 715762406,
+          "name": "Infernal Resilience"
+        },
+        {
+          "slot": 4,
+          "key": "citadel_ability_bull_leap",
+          "id": 509856396,
+          "name": "Seismic Impact"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "key": "hero_wraith",
+      "name": "Wraith",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "citadel_ability_card_toss",
+          "id": 1999680326,
+          "name": "Card Trick"
+        },
+        {
+          "slot": 2,
+          "key": "citadel_ability_projectmind",
+          "id": 4147641675,
+          "name": "Project Mind"
+        },
+        {
+          "slot": 3,
+          "key": "citadel_ability_wraith_rapidfire",
+          "id": 1842576017,
+          "name": "Full Auto"
+        },
+        {
+          "slot": 4,
+          "key": "citadel_ability_psychic_lift",
+          "id": 2981692841,
+          "name": "Telekinesis"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "key": "hero_forge",
+      "name": "McGinnis",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "citadel_ability_shieldedsentry",
+          "id": 3133377790,
+          "name": "Mini Turret"
+        },
+        {
+          "slot": 2,
+          "key": "citadel_ability_mobile_resupply",
+          "id": 2142734020,
+          "name": "Medicinal Specter"
+        },
+        {
+          "slot": 3,
+          "key": "citadel_ability_fissure_wall",
+          "id": 1725685134,
+          "name": "Spectral Wall"
+        },
+        {
+          "slot": 4,
+          "key": "citadel_ability_rocket_barrage",
+          "id": 3503044146,
+          "name": "Heavy Barrage"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "key": "hero_chrono",
+      "name": "Paradox",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "citadel_ability_chrono_pulse_grenade",
+          "id": 58655583,
+          "name": "Pulse Grenade"
+        },
+        {
+          "slot": 2,
+          "key": "citadel_ability_chrono_time_wall",
+          "id": 1366719170,
+          "name": "Time Wall"
+        },
+        {
+          "slot": 3,
+          "key": "citadel_ability_chrono_kinetic_carbine",
+          "id": 1128670012,
+          "name": "Kinetic Carbine"
+        },
+        {
+          "slot": 4,
+          "key": "citadel_ability_chrono_swap",
+          "id": 2917891787,
+          "name": "Paradoxical Swap"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "key": "hero_dynamo",
+      "name": "Dynamo",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "citadel_ability_stomp",
+          "id": 3760705623,
+          "name": "Kinetic Pulse"
+        },
+        {
+          "slot": 2,
+          "key": "citadel_ability_void_sphere",
+          "id": 2031714424,
+          "name": "Quantum Entanglement"
+        },
+        {
+          "slot": 3,
+          "key": "citadel_ability_nikuman",
+          "id": 492030745,
+          "name": "Rejuvenating Aurora"
+        },
+        {
+          "slot": 4,
+          "key": "citadel_ability_self_vacuum",
+          "id": 249410288,
+          "name": "Singularity"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "key": "hero_kelvin",
+      "name": "Kelvin",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_ice_grenade",
+          "id": 18921423,
+          "name": "Frost Grenade"
+        },
+        {
+          "slot": 2,
+          "key": "ability_icepath",
+          "id": 1963397252,
+          "name": "Ice Path"
+        },
+        {
+          "slot": 3,
+          "key": "ability_icebeam",
+          "id": 2351041382,
+          "name": "Arctic Beam"
+        },
+        {
+          "slot": 4,
+          "key": "ability_ice_dome",
+          "id": 3826390464,
+          "name": "Frozen Shelter"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "key": "hero_haze",
+      "name": "Haze",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_sleep_dagger",
+          "id": 2948410412,
+          "name": "Sleep Dagger"
+        },
+        {
+          "slot": 2,
+          "key": "ability_smoke_bomb",
+          "id": 2414191464,
+          "name": "Smoke Bomb"
+        },
+        {
+          "slot": 3,
+          "key": "ability_stacking_damage",
+          "id": 1080948381,
+          "name": "Fixation"
+        },
+        {
+          "slot": 4,
+          "key": "ability_bullet_flurry",
+          "id": 731943444,
+          "name": "Bullet Dance"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "key": "hero_astro",
+      "name": "Holliday",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_explosive_barrel",
+          "id": 1235098866,
+          "name": "Powder Keg"
+        },
+        {
+          "slot": 2,
+          "key": "ability_bounce_pad",
+          "id": 2240607294,
+          "name": "Bounce Pad"
+        },
+        {
+          "slot": 3,
+          "key": "ability_crackshot",
+          "id": 4179229681,
+          "name": "Crackshot"
+        },
+        {
+          "slot": 4,
+          "key": "ability_gravity_lasso",
+          "id": 3190606822,
+          "name": "Spirit Lasso"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "key": "hero_bebop",
+      "name": "Bebop",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "citadel_ability_uppercut",
+          "id": 3089858203,
+          "name": "Exploding Uppercut"
+        },
+        {
+          "slot": 2,
+          "key": "citadel_ability_sticky_bomb",
+          "id": 2521902222,
+          "name": "Sticky Bomb"
+        },
+        {
+          "slot": 3,
+          "key": "citadel_ability_hook",
+          "id": 1928108461,
+          "name": "Grapple Arm"
+        },
+        {
+          "slot": 4,
+          "key": "citadel_ability_bebop_laser_beam",
+          "id": 3832675871,
+          "name": "Hyper Beam"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "key": "hero_nano",
+      "name": "Calico",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_nano_clustergrenade",
+          "id": 4131517918,
+          "name": "Gloom Bombs"
+        },
+        {
+          "slot": 2,
+          "key": "ability_nano_dash",
+          "id": 1426567660,
+          "name": "Leaping Slash"
+        },
+        {
+          "slot": 3,
+          "key": "ability_nano_catform",
+          "id": 1009029159,
+          "name": "Ava"
+        },
+        {
+          "slot": 4,
+          "key": "ability_nano_shadow_pulse",
+          "id": 2054144742,
+          "name": "Return to Shadows"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "key": "hero_orion",
+      "name": "Grey Talon",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_charged_shot",
+          "id": 548943648,
+          "name": "Charged Shot"
+        },
+        {
+          "slot": 2,
+          "key": "ability_power_jump",
+          "id": 3452399392,
+          "name": "Rain of Arrows"
+        },
+        {
+          "slot": 3,
+          "key": "ability_immobilize_trap",
+          "id": 512733154,
+          "name": "Spirit Snare"
+        },
+        {
+          "slot": 4,
+          "key": "ability_guided_arrow",
+          "id": 3242902780,
+          "name": "Guided Owl"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "key": "hero_krill",
+      "name": "Mo & Krill",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_intimidate",
+          "id": 1454278799,
+          "name": "Scorn"
+        },
+        {
+          "slot": 2,
+          "key": "ability_burrow",
+          "id": 2406758797,
+          "name": "Burrow"
+        },
+        {
+          "slot": 3,
+          "key": "ability_throw_sand",
+          "id": 1914797280,
+          "name": "Sand Blast"
+        },
+        {
+          "slot": 4,
+          "key": "ability_ult_combo",
+          "id": 1917840730,
+          "name": "Combo"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "key": "hero_shiv",
+      "name": "Shiv",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "citadel_ability_shiv_dagger",
+          "id": 2460791803,
+          "name": "Serrated Knives"
+        },
+        {
+          "slot": 2,
+          "key": "citadel_ability_shiv_dash",
+          "id": 1458044103,
+          "name": "Slice and Dice"
+        },
+        {
+          "slot": 3,
+          "key": "citadel_ability_shiv_defer_damage",
+          "id": 1537272748,
+          "name": "Bloodletting"
+        },
+        {
+          "slot": 4,
+          "key": "citadel_ability_shiv_killing_blow",
+          "id": 1835738020,
+          "name": "Killing Blow"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "key": "hero_tengu",
+      "name": "Ivy",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "citadel_ability_tengu_urn",
+          "id": 4111222521,
+          "name": "Entangling Thorns"
+        },
+        {
+          "slot": 2,
+          "key": "citadel_ability_tangotether",
+          "id": 1531378655,
+          "name": "Kudzu Connection"
+        },
+        {
+          "slot": 3,
+          "key": "citadel_ability_tengu_stone_form",
+          "id": 3642273386,
+          "name": "Stone Form"
+        },
+        {
+          "slot": 4,
+          "key": "citadel_ability_tengu_airlift",
+          "id": 1247583368,
+          "name": "Air Drop"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "key": "hero_warden",
+      "name": "Warden",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_warden_crowd_control",
+          "id": 2656490109,
+          "name": "Alchemical Flask"
+        },
+        {
+          "slot": 2,
+          "key": "ability_warden_high_alert",
+          "id": 2751689917,
+          "name": "Willpower"
+        },
+        {
+          "slot": 3,
+          "key": "ability_warden_lock_down",
+          "id": 1656913918,
+          "name": "Binding Word"
+        },
+        {
+          "slot": 4,
+          "key": "ability_warden_riot_protocol",
+          "id": 2702908623,
+          "name": "Last Stand"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "key": "hero_yamato",
+      "name": "Yamato",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "citadel_ability_power_slash",
+          "id": 3255651252,
+          "name": "Power Slash"
+        },
+        {
+          "slot": 2,
+          "key": "citadel_ability_flying_strike",
+          "id": 2566573207,
+          "name": "Flying Slash"
+        },
+        {
+          "slot": 3,
+          "key": "citadel_ability_healing_slash",
+          "id": 2366960452,
+          "name": "Crimson Slash"
+        },
+        {
+          "slot": 4,
+          "key": "citadel_ability_infinity_slash",
+          "id": 3319782965,
+          "name": "Shadow Transformation"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "key": "hero_lash",
+      "name": "Lash",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "citadel_ability_lash_down_strike",
+          "id": 3561817145,
+          "name": "Ground Strike"
+        },
+        {
+          "slot": 2,
+          "key": "citadel_ability_lash",
+          "id": 2670099061,
+          "name": "Grapple"
+        },
+        {
+          "slot": 3,
+          "key": "ability_lash_flog",
+          "id": 519124136,
+          "name": "Flog"
+        },
+        {
+          "slot": 4,
+          "key": "citadel_ability_lash_ultimate",
+          "id": 397010810,
+          "name": "Death Slam"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "key": "hero_viscous",
+      "name": "Viscous",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "viscous_goo_grenade",
+          "id": 3247040238,
+          "name": "Splatter"
+        },
+        {
+          "slot": 2,
+          "key": "viscous_restorative_goo",
+          "id": 3788152387,
+          "name": "The Cube"
+        },
+        {
+          "slot": 3,
+          "key": "viscous_telepunch",
+          "id": 1020817390,
+          "name": "Puddle Punch"
+        },
+        {
+          "slot": 4,
+          "key": "viscous_goo_bowling_ball",
+          "id": 4206531918,
+          "name": "Goo Ball"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "key": "hero_synth",
+      "name": "Pocket",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "synth_barrage",
+          "id": 938149308,
+          "name": "Barrage"
+        },
+        {
+          "slot": 2,
+          "key": "synth_plasma_flux",
+          "id": 1976701714,
+          "name": "Flying Cloak"
+        },
+        {
+          "slot": 3,
+          "key": "synth_pulse",
+          "id": 3747867012,
+          "name": "Enchanter's Satchel"
+        },
+        {
+          "slot": 4,
+          "key": "synth_affliction",
+          "id": 2954330093,
+          "name": "Affliction"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "key": "hero_mirage",
+      "name": "Mirage",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "mirage_fire_beetles",
+          "id": 3733594387,
+          "name": "Fire Scarabs"
+        },
+        {
+          "slot": 2,
+          "key": "mirage_tornado",
+          "id": 1336069669,
+          "name": "Dust Devil"
+        },
+        {
+          "slot": 3,
+          "key": "mirage_sand_phantom",
+          "id": 2221949202,
+          "name": "Djinn's Mark"
+        },
+        {
+          "slot": 4,
+          "key": "mirage_teleport",
+          "id": 2604653402,
+          "name": "Traveler"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "key": "hero_viper",
+      "name": "Vyper",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_viper_debuffdagger",
+          "id": 645773760,
+          "name": "Screwjab Dagger"
+        },
+        {
+          "slot": 2,
+          "key": "ability_viper_venom",
+          "id": 3428732129,
+          "name": "Lethal Venom"
+        },
+        {
+          "slot": 3,
+          "key": "ability_viper_snakedash",
+          "id": 1469918191,
+          "name": "Slither"
+        },
+        {
+          "slot": 4,
+          "key": "ability_viper_petrifybola",
+          "id": 1594727071,
+          "name": "Petrifying Bola"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "key": "hero_magician",
+      "name": "Sinclair",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_magician_magicbolt",
+          "id": 3156905386,
+          "name": "Vexing Bolt"
+        },
+        {
+          "slot": 2,
+          "key": "ability_magician_cloneturret",
+          "id": 12456023,
+          "name": "Spectral Assistant"
+        },
+        {
+          "slot": 3,
+          "key": "ability_magician_animalhexarea",
+          "id": 2142213586,
+          "name": "Rabbit Hex"
+        },
+        {
+          "slot": 4,
+          "key": "ability_magician_copyult",
+          "id": 191022746,
+          "name": "Audience Participation"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "key": "hero_vampirebat",
+      "name": "Mina",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_vampirebat_steallife",
+          "id": 193508101,
+          "name": "Rake"
+        },
+        {
+          "slot": 2,
+          "key": "ability_vampirebat_batblink",
+          "id": 2398133749,
+          "name": "Sanguine Retreat"
+        },
+        {
+          "slot": 3,
+          "key": "ability_vampirebat_lovebites",
+          "id": 1233782561,
+          "name": "Love Bites"
+        },
+        {
+          "slot": 4,
+          "key": "ability_vampirebat_batswarm",
+          "id": 3379486147,
+          "name": "Nox Nostra"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "key": "hero_drifter",
+      "name": "Drifter",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "drifter_blood_blast",
+          "id": 3120550633,
+          "name": "Rend"
+        },
+        {
+          "slot": 2,
+          "key": "drifter_shadow_mark",
+          "id": 1264175662,
+          "name": "Stalker's Mark"
+        },
+        {
+          "slot": 3,
+          "key": "ability_drifter_hunger",
+          "id": 1033019133,
+          "name": "Bloodscent"
+        },
+        {
+          "slot": 4,
+          "key": "drifter_darkness",
+          "id": 1168182161,
+          "name": "Eternal Night"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "key": "hero_priest",
+      "name": "Venator",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_priest_flashbang",
+          "id": 911307831,
+          "name": "Consecrating Grenade"
+        },
+        {
+          "slot": 2,
+          "key": "ability_priest_knockback",
+          "id": 1764146857,
+          "name": "Gutshot"
+        },
+        {
+          "slot": 3,
+          "key": "ability_priest_beartrap",
+          "id": 11154161,
+          "name": "Hex-Lined Snap Trap"
+        },
+        {
+          "slot": 4,
+          "key": "ability_priest_weaponswap",
+          "id": 2918874166,
+          "name": "Ira Domini"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "key": "hero_frank",
+      "name": "Victor",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_frank_shocktarget2",
+          "id": 2043074967,
+          "name": "Pain Battery"
+        },
+        {
+          "slot": 2,
+          "key": "ability_frank_selfzap",
+          "id": 3727084744,
+          "name": "Jumpstart"
+        },
+        {
+          "slot": 3,
+          "key": "ability_frank_painaura",
+          "id": 1472593493,
+          "name": "Aura of Suffering"
+        },
+        {
+          "slot": 4,
+          "key": "ability_frank_revive",
+          "id": 3493884851,
+          "name": "Shocking Reanimation"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "key": "hero_bookworm",
+      "name": "Paige",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_bookworm_dragonfire",
+          "id": 604448162,
+          "name": "Bookwyrm"
+        },
+        {
+          "slot": 2,
+          "key": "ability_bookworm_knightbarrier",
+          "id": 3553292912,
+          "name": "Plot Armor"
+        },
+        {
+          "slot": 3,
+          "key": "ability_bookworm_aoemagic",
+          "id": 3054993162,
+          "name": "Captivating Read"
+        },
+        {
+          "slot": 4,
+          "key": "ability_bookworm_knightcharge",
+          "id": 1841901343,
+          "name": "Rallying Charge"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "key": "hero_doorman",
+      "name": "The Doorman",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_doorman_bomb",
+          "id": 103496908,
+          "name": "Call Bell"
+        },
+        {
+          "slot": 2,
+          "key": "ability_doorman_doorway",
+          "id": 109766091,
+          "name": "Doorway"
+        },
+        {
+          "slot": 3,
+          "key": "ability_doorman_luggage_cart",
+          "id": 1719512318,
+          "name": "Luggage Cart"
+        },
+        {
+          "slot": 4,
+          "key": "ability_doorman_hotel",
+          "id": 1703045691,
+          "name": "Hotel Guest"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "key": "hero_punkgoat",
+      "name": "Billy",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_punkgoat_ult",
+          "id": 1841661392,
+          "name": "Bashdown"
+        },
+        {
+          "slot": 2,
+          "key": "ability_punkgoat_goatflip",
+          "id": 1792773251,
+          "name": "Rising Ram"
+        },
+        {
+          "slot": 3,
+          "key": "ability_punkgoat_blasted",
+          "id": 3296031213,
+          "name": "Blasted"
+        },
+        {
+          "slot": 4,
+          "key": "ability_punkgoat_tether",
+          "id": 3762861984,
+          "name": "Chain Gang"
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "key": "hero_necro",
+      "name": "Graves",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_necro_hauntingskull",
+          "id": 3214055642,
+          "name": "Jar of Dead"
+        },
+        {
+          "slot": 2,
+          "key": "ability_necro_zombiewall",
+          "id": 2001589780,
+          "name": "Grasping Hands"
+        },
+        {
+          "slot": 3,
+          "key": "ability_necro_fear",
+          "id": 629925354,
+          "name": "Essence Theft"
+        },
+        {
+          "slot": 4,
+          "key": "ability_necro_gravestone",
+          "id": 4110547059,
+          "name": "Borrowed Decree"
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "key": "hero_fencer",
+      "name": "Apollo",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_fencer_throwblade",
+          "id": 725153709,
+          "name": "Disengaging Sigil"
+        },
+        {
+          "slot": 2,
+          "key": "ability_fencer_riposte",
+          "id": 2006773718,
+          "name": "Riposte"
+        },
+        {
+          "slot": 3,
+          "key": "ability_fencer_lunge",
+          "id": 147493976,
+          "name": "Flawless Advance"
+        },
+        {
+          "slot": 4,
+          "key": "ability_fencer_ultimate",
+          "id": 494112189,
+          "name": "Itani Lo Sahn"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "key": "hero_deadpack",
+      "name": "Deadman Danny",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_deadpack_chargeblast",
+          "id": 2603013853,
+          "name": "Strix Salvo"
+        },
+        {
+          "slot": 2,
+          "key": "ability_deadpack_rocketeer",
+          "id": 1904698842,
+          "name": "Chimera Mk1"
+        },
+        {
+          "slot": 3,
+          "key": "ability_deadpack_flamethrower",
+          "id": 374042410,
+          "name": "Jettison Fuel"
+        },
+        {
+          "slot": 4,
+          "key": "ability_deadpack_ultimate",
+          "id": 1026127931,
+          "name": "Close The Deal"
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "key": "hero_familiar",
+      "name": "Rem",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_familiar_ability02",
+          "id": 3692321247,
+          "name": "Pillow Toss"
+        },
+        {
+          "slot": 2,
+          "key": "ability_familiar_attach",
+          "id": 1568845221,
+          "name": "Tag Along"
+        },
+        {
+          "slot": 3,
+          "key": "ability_familiar_helpinghands",
+          "id": 536278136,
+          "name": "Lil Helpers"
+        },
+        {
+          "slot": 4,
+          "key": "ability_familiar_ability01",
+          "id": 2396527575,
+          "name": "Naptime"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "key": "hero_werewolf",
+      "name": "Silver",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_werewolf_unloadgun",
+          "id": 1385849824,
+          "name": "Slam Fire"
+        },
+        {
+          "slot": 2,
+          "key": "ability_werewolf_kickflip",
+          "id": 2717130900,
+          "name": "Boot Kick"
+        },
+        {
+          "slot": 3,
+          "key": "ability_werewolf_netshot",
+          "id": 3983754897,
+          "name": "Entangling Bola"
+        },
+        {
+          "slot": 4,
+          "key": "ability_werewolf_transformation",
+          "id": 515791019,
+          "name": "Lycan Curse"
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "key": "hero_unicorn",
+      "name": "Celeste",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_unicorn_radiantblast",
+          "id": 3443575800,
+          "name": "Light Eater"
+        },
+        {
+          "slot": 2,
+          "key": "ability_unicorn_prismaticguard",
+          "id": 1950738949,
+          "name": "Dazzling Trick"
+        },
+        {
+          "slot": 3,
+          "key": "ability_unicorn_luminousstrike",
+          "id": 1011349580,
+          "name": "Radiant Daggers"
+        },
+        {
+          "slot": 4,
+          "key": "ability_unicorn_dazzlingorb",
+          "id": 2590796390,
+          "name": "Shining Wonder"
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "key": "hero_ratking",
+      "name": "Rat King",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_ratking_scrap_grenade",
+          "id": 3002308408,
+          "name": "Scrap Grenade"
+        },
+        {
+          "slot": 2,
+          "key": "ability_ratking_ratnibble",
+          "id": 3681399397,
+          "name": "Rat Swarm"
+        },
+        {
+          "slot": 3,
+          "key": "ability_ratking_ratarmor",
+          "id": 690412829,
+          "name": "Royal Pestments"
+        },
+        {
+          "slot": 4,
+          "key": "ability_ratking_standard_bearer",
+          "id": 1627989937,
+          "name": "Rule, Ratannia!"
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "key": "hero_chessmaster",
+      "name": "Solomon",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_chessmaster_throwbishop",
+          "id": 4011110259,
+          "name": "Setup Bishop"
+        },
+        {
+          "slot": 2,
+          "key": "ability_chessmaster_knightbuff",
+          "id": 4180486641,
+          "name": "Kingside Knight"
+        },
+        {
+          "slot": 3,
+          "key": "ability_chessmaster_forkpiece",
+          "id": 2424652896,
+          "name": "Rook Battery"
+        },
+        {
+          "slot": 4,
+          "key": "ability_chessmaster_queen",
+          "id": 1389230689,
+          "name": "Develop Queen"
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "key": "hero_nurse",
+      "name": "Nurse Harrow",
+      "abilities": [
+        {
+          "slot": 1,
+          "key": "ability_nurse_leech_therapy",
+          "id": 267712790,
+          "name": "Leech Therapy"
+        },
+        {
+          "slot": 2,
+          "key": "ability_nurse_adrenaline_rush",
+          "id": 3621314027,
+          "name": "Wretched Vapors"
+        },
+        {
+          "slot": 3,
+          "key": "ability_nurse_healing_needles",
+          "id": 683490631,
+          "name": "Healing Needles"
+        },
+        {
+          "slot": 4,
+          "key": "ability_nurse_fear",
+          "id": 3427093887,
+          "name": "Lurking Terrors"
+        }
+      ]
+    }
+  ],
+  "abilities": [
+    {
+      "id": 491391007,
+      "key": "ability_incendiary_projectile",
+      "name": "Napalm",
+      "hero_id": 1,
+      "hero_name": "Infernus",
+      "slot": 1
+    },
+    {
+      "id": 3516947824,
+      "key": "ability_flame_dash",
+      "name": "Flame Dash",
+      "hero_id": 1,
+      "hero_name": "Infernus",
+      "slot": 2
+    },
+    {
+      "id": 1593133799,
+      "key": "ability_afterburn",
+      "name": "Afterburn",
+      "hero_id": 1,
+      "hero_name": "Infernus",
+      "slot": 3
+    },
+    {
+      "id": 1142270357,
+      "key": "ability_fire_bomb",
+      "name": "Concussive Combustion",
+      "hero_id": 1,
+      "hero_name": "Infernus",
+      "slot": 4
+    },
+    {
+      "id": 1065103387,
+      "key": "citadel_ability_lightning_ball",
+      "name": "Lightning Ball",
+      "hero_id": 2,
+      "hero_name": "Seven",
+      "slot": 1
+    },
+    {
+      "id": 1074714947,
+      "key": "citadel_ability_static_charge",
+      "name": "Static Charge",
+      "hero_id": 2,
+      "hero_name": "Seven",
+      "slot": 2
+    },
+    {
+      "id": 539192269,
+      "key": "ability_power_surge",
+      "name": "Power Surge",
+      "hero_id": 2,
+      "hero_name": "Seven",
+      "slot": 3
+    },
+    {
+      "id": 2061574352,
+      "key": "citadel_ability_storm_cloud",
+      "name": "Storm Cloud",
+      "hero_id": 2,
+      "hero_name": "Seven",
+      "slot": 4
+    },
+    {
+      "id": 537527508,
+      "key": "citadel_ability_hornet_chain",
+      "name": "Stake",
+      "hero_id": 3,
+      "hero_name": "Vindicta",
+      "slot": 1
+    },
+    {
+      "id": 1796564033,
+      "key": "citadel_ability_hornet_leap",
+      "name": "Flight",
+      "hero_id": 3,
+      "hero_name": "Vindicta",
+      "slot": 2
+    },
+    {
+      "id": 2048438176,
+      "key": "citadel_ability_hornet_sting",
+      "name": "Crow Familiar",
+      "hero_id": 3,
+      "hero_name": "Vindicta",
+      "slot": 3
+    },
+    {
+      "id": 775377419,
+      "key": "citadel_ability_hornet_snipe",
+      "name": "Assassinate",
+      "hero_id": 3,
+      "hero_name": "Vindicta",
+      "slot": 4
+    },
+    {
+      "id": 715325746,
+      "key": "ability_blood_bomb",
+      "name": "Essence Bomb",
+      "hero_id": 4,
+      "hero_name": "Lady Geist",
+      "slot": 1
+    },
+    {
+      "id": 218284420,
+      "key": "ability_life_drain",
+      "name": "Life Drain",
+      "hero_id": 4,
+      "hero_name": "Lady Geist",
+      "slot": 2
+    },
+    {
+      "id": 3230530872,
+      "key": "ability_blood_shards",
+      "name": "Malice",
+      "hero_id": 4,
+      "hero_name": "Lady Geist",
+      "slot": 3
+    },
+    {
+      "id": 1307289689,
+      "key": "ability_health_swap",
+      "name": "Soul Exchange",
+      "hero_id": 4,
+      "hero_name": "Lady Geist",
+      "slot": 4
+    },
+    {
+      "id": 4072270083,
+      "key": "citadel_ability_bull_heal",
+      "name": "Siphon Life",
+      "hero_id": 6,
+      "hero_name": "Abrams",
+      "slot": 1
+    },
+    {
+      "id": 2824119765,
+      "key": "citadel_ability_bull_charge",
+      "name": "Shoulder Charge",
+      "hero_id": 6,
+      "hero_name": "Abrams",
+      "slot": 2
+    },
+    {
+      "id": 715762406,
+      "key": "citadel_ability_passive_beefy",
+      "name": "Infernal Resilience",
+      "hero_id": 6,
+      "hero_name": "Abrams",
+      "slot": 3
+    },
+    {
+      "id": 509856396,
+      "key": "citadel_ability_bull_leap",
+      "name": "Seismic Impact",
+      "hero_id": 6,
+      "hero_name": "Abrams",
+      "slot": 4
+    },
+    {
+      "id": 1999680326,
+      "key": "citadel_ability_card_toss",
+      "name": "Card Trick",
+      "hero_id": 7,
+      "hero_name": "Wraith",
+      "slot": 1
+    },
+    {
+      "id": 4147641675,
+      "key": "citadel_ability_projectmind",
+      "name": "Project Mind",
+      "hero_id": 7,
+      "hero_name": "Wraith",
+      "slot": 2
+    },
+    {
+      "id": 1842576017,
+      "key": "citadel_ability_wraith_rapidfire",
+      "name": "Full Auto",
+      "hero_id": 7,
+      "hero_name": "Wraith",
+      "slot": 3
+    },
+    {
+      "id": 2981692841,
+      "key": "citadel_ability_psychic_lift",
+      "name": "Telekinesis",
+      "hero_id": 7,
+      "hero_name": "Wraith",
+      "slot": 4
+    },
+    {
+      "id": 3133377790,
+      "key": "citadel_ability_shieldedsentry",
+      "name": "Mini Turret",
+      "hero_id": 8,
+      "hero_name": "McGinnis",
+      "slot": 1
+    },
+    {
+      "id": 2142734020,
+      "key": "citadel_ability_mobile_resupply",
+      "name": "Medicinal Specter",
+      "hero_id": 8,
+      "hero_name": "McGinnis",
+      "slot": 2
+    },
+    {
+      "id": 1725685134,
+      "key": "citadel_ability_fissure_wall",
+      "name": "Spectral Wall",
+      "hero_id": 8,
+      "hero_name": "McGinnis",
+      "slot": 3
+    },
+    {
+      "id": 3503044146,
+      "key": "citadel_ability_rocket_barrage",
+      "name": "Heavy Barrage",
+      "hero_id": 8,
+      "hero_name": "McGinnis",
+      "slot": 4
+    },
+    {
+      "id": 58655583,
+      "key": "citadel_ability_chrono_pulse_grenade",
+      "name": "Pulse Grenade",
+      "hero_id": 10,
+      "hero_name": "Paradox",
+      "slot": 1
+    },
+    {
+      "id": 1366719170,
+      "key": "citadel_ability_chrono_time_wall",
+      "name": "Time Wall",
+      "hero_id": 10,
+      "hero_name": "Paradox",
+      "slot": 2
+    },
+    {
+      "id": 1128670012,
+      "key": "citadel_ability_chrono_kinetic_carbine",
+      "name": "Kinetic Carbine",
+      "hero_id": 10,
+      "hero_name": "Paradox",
+      "slot": 3
+    },
+    {
+      "id": 2917891787,
+      "key": "citadel_ability_chrono_swap",
+      "name": "Paradoxical Swap",
+      "hero_id": 10,
+      "hero_name": "Paradox",
+      "slot": 4
+    },
+    {
+      "id": 3760705623,
+      "key": "citadel_ability_stomp",
+      "name": "Kinetic Pulse",
+      "hero_id": 11,
+      "hero_name": "Dynamo",
+      "slot": 1
+    },
+    {
+      "id": 2031714424,
+      "key": "citadel_ability_void_sphere",
+      "name": "Quantum Entanglement",
+      "hero_id": 11,
+      "hero_name": "Dynamo",
+      "slot": 2
+    },
+    {
+      "id": 492030745,
+      "key": "citadel_ability_nikuman",
+      "name": "Rejuvenating Aurora",
+      "hero_id": 11,
+      "hero_name": "Dynamo",
+      "slot": 3
+    },
+    {
+      "id": 249410288,
+      "key": "citadel_ability_self_vacuum",
+      "name": "Singularity",
+      "hero_id": 11,
+      "hero_name": "Dynamo",
+      "slot": 4
+    },
+    {
+      "id": 18921423,
+      "key": "ability_ice_grenade",
+      "name": "Frost Grenade",
+      "hero_id": 12,
+      "hero_name": "Kelvin",
+      "slot": 1
+    },
+    {
+      "id": 1963397252,
+      "key": "ability_icepath",
+      "name": "Ice Path",
+      "hero_id": 12,
+      "hero_name": "Kelvin",
+      "slot": 2
+    },
+    {
+      "id": 2351041382,
+      "key": "ability_icebeam",
+      "name": "Arctic Beam",
+      "hero_id": 12,
+      "hero_name": "Kelvin",
+      "slot": 3
+    },
+    {
+      "id": 3826390464,
+      "key": "ability_ice_dome",
+      "name": "Frozen Shelter",
+      "hero_id": 12,
+      "hero_name": "Kelvin",
+      "slot": 4
+    },
+    {
+      "id": 2948410412,
+      "key": "ability_sleep_dagger",
+      "name": "Sleep Dagger",
+      "hero_id": 13,
+      "hero_name": "Haze",
+      "slot": 1
+    },
+    {
+      "id": 2414191464,
+      "key": "ability_smoke_bomb",
+      "name": "Smoke Bomb",
+      "hero_id": 13,
+      "hero_name": "Haze",
+      "slot": 2
+    },
+    {
+      "id": 1080948381,
+      "key": "ability_stacking_damage",
+      "name": "Fixation",
+      "hero_id": 13,
+      "hero_name": "Haze",
+      "slot": 3
+    },
+    {
+      "id": 731943444,
+      "key": "ability_bullet_flurry",
+      "name": "Bullet Dance",
+      "hero_id": 13,
+      "hero_name": "Haze",
+      "slot": 4
+    },
+    {
+      "id": 1235098866,
+      "key": "ability_explosive_barrel",
+      "name": "Powder Keg",
+      "hero_id": 14,
+      "hero_name": "Holliday",
+      "slot": 1
+    },
+    {
+      "id": 2240607294,
+      "key": "ability_bounce_pad",
+      "name": "Bounce Pad",
+      "hero_id": 14,
+      "hero_name": "Holliday",
+      "slot": 2
+    },
+    {
+      "id": 4179229681,
+      "key": "ability_crackshot",
+      "name": "Crackshot",
+      "hero_id": 14,
+      "hero_name": "Holliday",
+      "slot": 3
+    },
+    {
+      "id": 3190606822,
+      "key": "ability_gravity_lasso",
+      "name": "Spirit Lasso",
+      "hero_id": 14,
+      "hero_name": "Holliday",
+      "slot": 4
+    },
+    {
+      "id": 3089858203,
+      "key": "citadel_ability_uppercut",
+      "name": "Exploding Uppercut",
+      "hero_id": 15,
+      "hero_name": "Bebop",
+      "slot": 1
+    },
+    {
+      "id": 2521902222,
+      "key": "citadel_ability_sticky_bomb",
+      "name": "Sticky Bomb",
+      "hero_id": 15,
+      "hero_name": "Bebop",
+      "slot": 2
+    },
+    {
+      "id": 1928108461,
+      "key": "citadel_ability_hook",
+      "name": "Grapple Arm",
+      "hero_id": 15,
+      "hero_name": "Bebop",
+      "slot": 3
+    },
+    {
+      "id": 3832675871,
+      "key": "citadel_ability_bebop_laser_beam",
+      "name": "Hyper Beam",
+      "hero_id": 15,
+      "hero_name": "Bebop",
+      "slot": 4
+    },
+    {
+      "id": 4131517918,
+      "key": "ability_nano_clustergrenade",
+      "name": "Gloom Bombs",
+      "hero_id": 16,
+      "hero_name": "Calico",
+      "slot": 1
+    },
+    {
+      "id": 1426567660,
+      "key": "ability_nano_dash",
+      "name": "Leaping Slash",
+      "hero_id": 16,
+      "hero_name": "Calico",
+      "slot": 2
+    },
+    {
+      "id": 1009029159,
+      "key": "ability_nano_catform",
+      "name": "Ava",
+      "hero_id": 16,
+      "hero_name": "Calico",
+      "slot": 3
+    },
+    {
+      "id": 2054144742,
+      "key": "ability_nano_shadow_pulse",
+      "name": "Return to Shadows",
+      "hero_id": 16,
+      "hero_name": "Calico",
+      "slot": 4
+    },
+    {
+      "id": 548943648,
+      "key": "ability_charged_shot",
+      "name": "Charged Shot",
+      "hero_id": 17,
+      "hero_name": "Grey Talon",
+      "slot": 1
+    },
+    {
+      "id": 3452399392,
+      "key": "ability_power_jump",
+      "name": "Rain of Arrows",
+      "hero_id": 17,
+      "hero_name": "Grey Talon",
+      "slot": 2
+    },
+    {
+      "id": 512733154,
+      "key": "ability_immobilize_trap",
+      "name": "Spirit Snare",
+      "hero_id": 17,
+      "hero_name": "Grey Talon",
+      "slot": 3
+    },
+    {
+      "id": 3242902780,
+      "key": "ability_guided_arrow",
+      "name": "Guided Owl",
+      "hero_id": 17,
+      "hero_name": "Grey Talon",
+      "slot": 4
+    },
+    {
+      "id": 1454278799,
+      "key": "ability_intimidate",
+      "name": "Scorn",
+      "hero_id": 18,
+      "hero_name": "Mo & Krill",
+      "slot": 1
+    },
+    {
+      "id": 2406758797,
+      "key": "ability_burrow",
+      "name": "Burrow",
+      "hero_id": 18,
+      "hero_name": "Mo & Krill",
+      "slot": 2
+    },
+    {
+      "id": 1914797280,
+      "key": "ability_throw_sand",
+      "name": "Sand Blast",
+      "hero_id": 18,
+      "hero_name": "Mo & Krill",
+      "slot": 3
+    },
+    {
+      "id": 1917840730,
+      "key": "ability_ult_combo",
+      "name": "Combo",
+      "hero_id": 18,
+      "hero_name": "Mo & Krill",
+      "slot": 4
+    },
+    {
+      "id": 2460791803,
+      "key": "citadel_ability_shiv_dagger",
+      "name": "Serrated Knives",
+      "hero_id": 19,
+      "hero_name": "Shiv",
+      "slot": 1
+    },
+    {
+      "id": 1458044103,
+      "key": "citadel_ability_shiv_dash",
+      "name": "Slice and Dice",
+      "hero_id": 19,
+      "hero_name": "Shiv",
+      "slot": 2
+    },
+    {
+      "id": 1537272748,
+      "key": "citadel_ability_shiv_defer_damage",
+      "name": "Bloodletting",
+      "hero_id": 19,
+      "hero_name": "Shiv",
+      "slot": 3
+    },
+    {
+      "id": 1835738020,
+      "key": "citadel_ability_shiv_killing_blow",
+      "name": "Killing Blow",
+      "hero_id": 19,
+      "hero_name": "Shiv",
+      "slot": 4
+    },
+    {
+      "id": 4111222521,
+      "key": "citadel_ability_tengu_urn",
+      "name": "Entangling Thorns",
+      "hero_id": 20,
+      "hero_name": "Ivy",
+      "slot": 1
+    },
+    {
+      "id": 1531378655,
+      "key": "citadel_ability_tangotether",
+      "name": "Kudzu Connection",
+      "hero_id": 20,
+      "hero_name": "Ivy",
+      "slot": 2
+    },
+    {
+      "id": 3642273386,
+      "key": "citadel_ability_tengu_stone_form",
+      "name": "Stone Form",
+      "hero_id": 20,
+      "hero_name": "Ivy",
+      "slot": 3
+    },
+    {
+      "id": 1247583368,
+      "key": "citadel_ability_tengu_airlift",
+      "name": "Air Drop",
+      "hero_id": 20,
+      "hero_name": "Ivy",
+      "slot": 4
+    },
+    {
+      "id": 2656490109,
+      "key": "ability_warden_crowd_control",
+      "name": "Alchemical Flask",
+      "hero_id": 25,
+      "hero_name": "Warden",
+      "slot": 1
+    },
+    {
+      "id": 2751689917,
+      "key": "ability_warden_high_alert",
+      "name": "Willpower",
+      "hero_id": 25,
+      "hero_name": "Warden",
+      "slot": 2
+    },
+    {
+      "id": 1656913918,
+      "key": "ability_warden_lock_down",
+      "name": "Binding Word",
+      "hero_id": 25,
+      "hero_name": "Warden",
+      "slot": 3
+    },
+    {
+      "id": 2702908623,
+      "key": "ability_warden_riot_protocol",
+      "name": "Last Stand",
+      "hero_id": 25,
+      "hero_name": "Warden",
+      "slot": 4
+    },
+    {
+      "id": 3255651252,
+      "key": "citadel_ability_power_slash",
+      "name": "Power Slash",
+      "hero_id": 27,
+      "hero_name": "Yamato",
+      "slot": 1
+    },
+    {
+      "id": 2566573207,
+      "key": "citadel_ability_flying_strike",
+      "name": "Flying Slash",
+      "hero_id": 27,
+      "hero_name": "Yamato",
+      "slot": 2
+    },
+    {
+      "id": 2366960452,
+      "key": "citadel_ability_healing_slash",
+      "name": "Crimson Slash",
+      "hero_id": 27,
+      "hero_name": "Yamato",
+      "slot": 3
+    },
+    {
+      "id": 3319782965,
+      "key": "citadel_ability_infinity_slash",
+      "name": "Shadow Transformation",
+      "hero_id": 27,
+      "hero_name": "Yamato",
+      "slot": 4
+    },
+    {
+      "id": 3561817145,
+      "key": "citadel_ability_lash_down_strike",
+      "name": "Ground Strike",
+      "hero_id": 31,
+      "hero_name": "Lash",
+      "slot": 1
+    },
+    {
+      "id": 2670099061,
+      "key": "citadel_ability_lash",
+      "name": "Grapple",
+      "hero_id": 31,
+      "hero_name": "Lash",
+      "slot": 2
+    },
+    {
+      "id": 519124136,
+      "key": "ability_lash_flog",
+      "name": "Flog",
+      "hero_id": 31,
+      "hero_name": "Lash",
+      "slot": 3
+    },
+    {
+      "id": 397010810,
+      "key": "citadel_ability_lash_ultimate",
+      "name": "Death Slam",
+      "hero_id": 31,
+      "hero_name": "Lash",
+      "slot": 4
+    },
+    {
+      "id": 3247040238,
+      "key": "viscous_goo_grenade",
+      "name": "Splatter",
+      "hero_id": 35,
+      "hero_name": "Viscous",
+      "slot": 1
+    },
+    {
+      "id": 3788152387,
+      "key": "viscous_restorative_goo",
+      "name": "The Cube",
+      "hero_id": 35,
+      "hero_name": "Viscous",
+      "slot": 2
+    },
+    {
+      "id": 1020817390,
+      "key": "viscous_telepunch",
+      "name": "Puddle Punch",
+      "hero_id": 35,
+      "hero_name": "Viscous",
+      "slot": 3
+    },
+    {
+      "id": 4206531918,
+      "key": "viscous_goo_bowling_ball",
+      "name": "Goo Ball",
+      "hero_id": 35,
+      "hero_name": "Viscous",
+      "slot": 4
+    },
+    {
+      "id": 938149308,
+      "key": "synth_barrage",
+      "name": "Barrage",
+      "hero_id": 50,
+      "hero_name": "Pocket",
+      "slot": 1
+    },
+    {
+      "id": 1976701714,
+      "key": "synth_plasma_flux",
+      "name": "Flying Cloak",
+      "hero_id": 50,
+      "hero_name": "Pocket",
+      "slot": 2
+    },
+    {
+      "id": 3747867012,
+      "key": "synth_pulse",
+      "name": "Enchanter's Satchel",
+      "hero_id": 50,
+      "hero_name": "Pocket",
+      "slot": 3
+    },
+    {
+      "id": 2954330093,
+      "key": "synth_affliction",
+      "name": "Affliction",
+      "hero_id": 50,
+      "hero_name": "Pocket",
+      "slot": 4
+    },
+    {
+      "id": 3733594387,
+      "key": "mirage_fire_beetles",
+      "name": "Fire Scarabs",
+      "hero_id": 52,
+      "hero_name": "Mirage",
+      "slot": 1
+    },
+    {
+      "id": 1336069669,
+      "key": "mirage_tornado",
+      "name": "Dust Devil",
+      "hero_id": 52,
+      "hero_name": "Mirage",
+      "slot": 2
+    },
+    {
+      "id": 2221949202,
+      "key": "mirage_sand_phantom",
+      "name": "Djinn's Mark",
+      "hero_id": 52,
+      "hero_name": "Mirage",
+      "slot": 3
+    },
+    {
+      "id": 2604653402,
+      "key": "mirage_teleport",
+      "name": "Traveler",
+      "hero_id": 52,
+      "hero_name": "Mirage",
+      "slot": 4
+    },
+    {
+      "id": 645773760,
+      "key": "ability_viper_debuffdagger",
+      "name": "Screwjab Dagger",
+      "hero_id": 58,
+      "hero_name": "Vyper",
+      "slot": 1
+    },
+    {
+      "id": 3428732129,
+      "key": "ability_viper_venom",
+      "name": "Lethal Venom",
+      "hero_id": 58,
+      "hero_name": "Vyper",
+      "slot": 2
+    },
+    {
+      "id": 1469918191,
+      "key": "ability_viper_snakedash",
+      "name": "Slither",
+      "hero_id": 58,
+      "hero_name": "Vyper",
+      "slot": 3
+    },
+    {
+      "id": 1594727071,
+      "key": "ability_viper_petrifybola",
+      "name": "Petrifying Bola",
+      "hero_id": 58,
+      "hero_name": "Vyper",
+      "slot": 4
+    },
+    {
+      "id": 3156905386,
+      "key": "ability_magician_magicbolt",
+      "name": "Vexing Bolt",
+      "hero_id": 60,
+      "hero_name": "Sinclair",
+      "slot": 1
+    },
+    {
+      "id": 12456023,
+      "key": "ability_magician_cloneturret",
+      "name": "Spectral Assistant",
+      "hero_id": 60,
+      "hero_name": "Sinclair",
+      "slot": 2
+    },
+    {
+      "id": 2142213586,
+      "key": "ability_magician_animalhexarea",
+      "name": "Rabbit Hex",
+      "hero_id": 60,
+      "hero_name": "Sinclair",
+      "slot": 3
+    },
+    {
+      "id": 191022746,
+      "key": "ability_magician_copyult",
+      "name": "Audience Participation",
+      "hero_id": 60,
+      "hero_name": "Sinclair",
+      "slot": 4
+    },
+    {
+      "id": 193508101,
+      "key": "ability_vampirebat_steallife",
+      "name": "Rake",
+      "hero_id": 63,
+      "hero_name": "Mina",
+      "slot": 1
+    },
+    {
+      "id": 2398133749,
+      "key": "ability_vampirebat_batblink",
+      "name": "Sanguine Retreat",
+      "hero_id": 63,
+      "hero_name": "Mina",
+      "slot": 2
+    },
+    {
+      "id": 1233782561,
+      "key": "ability_vampirebat_lovebites",
+      "name": "Love Bites",
+      "hero_id": 63,
+      "hero_name": "Mina",
+      "slot": 3
+    },
+    {
+      "id": 3379486147,
+      "key": "ability_vampirebat_batswarm",
+      "name": "Nox Nostra",
+      "hero_id": 63,
+      "hero_name": "Mina",
+      "slot": 4
+    },
+    {
+      "id": 3120550633,
+      "key": "drifter_blood_blast",
+      "name": "Rend",
+      "hero_id": 64,
+      "hero_name": "Drifter",
+      "slot": 1
+    },
+    {
+      "id": 1264175662,
+      "key": "drifter_shadow_mark",
+      "name": "Stalker's Mark",
+      "hero_id": 64,
+      "hero_name": "Drifter",
+      "slot": 2
+    },
+    {
+      "id": 1033019133,
+      "key": "ability_drifter_hunger",
+      "name": "Bloodscent",
+      "hero_id": 64,
+      "hero_name": "Drifter",
+      "slot": 3
+    },
+    {
+      "id": 1168182161,
+      "key": "drifter_darkness",
+      "name": "Eternal Night",
+      "hero_id": 64,
+      "hero_name": "Drifter",
+      "slot": 4
+    },
+    {
+      "id": 911307831,
+      "key": "ability_priest_flashbang",
+      "name": "Consecrating Grenade",
+      "hero_id": 65,
+      "hero_name": "Venator",
+      "slot": 1
+    },
+    {
+      "id": 1764146857,
+      "key": "ability_priest_knockback",
+      "name": "Gutshot",
+      "hero_id": 65,
+      "hero_name": "Venator",
+      "slot": 2
+    },
+    {
+      "id": 11154161,
+      "key": "ability_priest_beartrap",
+      "name": "Hex-Lined Snap Trap",
+      "hero_id": 65,
+      "hero_name": "Venator",
+      "slot": 3
+    },
+    {
+      "id": 2918874166,
+      "key": "ability_priest_weaponswap",
+      "name": "Ira Domini",
+      "hero_id": 65,
+      "hero_name": "Venator",
+      "slot": 4
+    },
+    {
+      "id": 2043074967,
+      "key": "ability_frank_shocktarget2",
+      "name": "Pain Battery",
+      "hero_id": 66,
+      "hero_name": "Victor",
+      "slot": 1
+    },
+    {
+      "id": 3727084744,
+      "key": "ability_frank_selfzap",
+      "name": "Jumpstart",
+      "hero_id": 66,
+      "hero_name": "Victor",
+      "slot": 2
+    },
+    {
+      "id": 1472593493,
+      "key": "ability_frank_painaura",
+      "name": "Aura of Suffering",
+      "hero_id": 66,
+      "hero_name": "Victor",
+      "slot": 3
+    },
+    {
+      "id": 3493884851,
+      "key": "ability_frank_revive",
+      "name": "Shocking Reanimation",
+      "hero_id": 66,
+      "hero_name": "Victor",
+      "slot": 4
+    },
+    {
+      "id": 604448162,
+      "key": "ability_bookworm_dragonfire",
+      "name": "Bookwyrm",
+      "hero_id": 67,
+      "hero_name": "Paige",
+      "slot": 1
+    },
+    {
+      "id": 3553292912,
+      "key": "ability_bookworm_knightbarrier",
+      "name": "Plot Armor",
+      "hero_id": 67,
+      "hero_name": "Paige",
+      "slot": 2
+    },
+    {
+      "id": 3054993162,
+      "key": "ability_bookworm_aoemagic",
+      "name": "Captivating Read",
+      "hero_id": 67,
+      "hero_name": "Paige",
+      "slot": 3
+    },
+    {
+      "id": 1841901343,
+      "key": "ability_bookworm_knightcharge",
+      "name": "Rallying Charge",
+      "hero_id": 67,
+      "hero_name": "Paige",
+      "slot": 4
+    },
+    {
+      "id": 103496908,
+      "key": "ability_doorman_bomb",
+      "name": "Call Bell",
+      "hero_id": 69,
+      "hero_name": "The Doorman",
+      "slot": 1
+    },
+    {
+      "id": 109766091,
+      "key": "ability_doorman_doorway",
+      "name": "Doorway",
+      "hero_id": 69,
+      "hero_name": "The Doorman",
+      "slot": 2
+    },
+    {
+      "id": 1719512318,
+      "key": "ability_doorman_luggage_cart",
+      "name": "Luggage Cart",
+      "hero_id": 69,
+      "hero_name": "The Doorman",
+      "slot": 3
+    },
+    {
+      "id": 1703045691,
+      "key": "ability_doorman_hotel",
+      "name": "Hotel Guest",
+      "hero_id": 69,
+      "hero_name": "The Doorman",
+      "slot": 4
+    },
+    {
+      "id": 1841661392,
+      "key": "ability_punkgoat_ult",
+      "name": "Bashdown",
+      "hero_id": 72,
+      "hero_name": "Billy",
+      "slot": 1
+    },
+    {
+      "id": 1792773251,
+      "key": "ability_punkgoat_goatflip",
+      "name": "Rising Ram",
+      "hero_id": 72,
+      "hero_name": "Billy",
+      "slot": 2
+    },
+    {
+      "id": 3296031213,
+      "key": "ability_punkgoat_blasted",
+      "name": "Blasted",
+      "hero_id": 72,
+      "hero_name": "Billy",
+      "slot": 3
+    },
+    {
+      "id": 3762861984,
+      "key": "ability_punkgoat_tether",
+      "name": "Chain Gang",
+      "hero_id": 72,
+      "hero_name": "Billy",
+      "slot": 4
+    },
+    {
+      "id": 3214055642,
+      "key": "ability_necro_hauntingskull",
+      "name": "Jar of Dead",
+      "hero_id": 76,
+      "hero_name": "Graves",
+      "slot": 1
+    },
+    {
+      "id": 2001589780,
+      "key": "ability_necro_zombiewall",
+      "name": "Grasping Hands",
+      "hero_id": 76,
+      "hero_name": "Graves",
+      "slot": 2
+    },
+    {
+      "id": 629925354,
+      "key": "ability_necro_fear",
+      "name": "Essence Theft",
+      "hero_id": 76,
+      "hero_name": "Graves",
+      "slot": 3
+    },
+    {
+      "id": 4110547059,
+      "key": "ability_necro_gravestone",
+      "name": "Borrowed Decree",
+      "hero_id": 76,
+      "hero_name": "Graves",
+      "slot": 4
+    },
+    {
+      "id": 725153709,
+      "key": "ability_fencer_throwblade",
+      "name": "Disengaging Sigil",
+      "hero_id": 77,
+      "hero_name": "Apollo",
+      "slot": 1
+    },
+    {
+      "id": 2006773718,
+      "key": "ability_fencer_riposte",
+      "name": "Riposte",
+      "hero_id": 77,
+      "hero_name": "Apollo",
+      "slot": 2
+    },
+    {
+      "id": 147493976,
+      "key": "ability_fencer_lunge",
+      "name": "Flawless Advance",
+      "hero_id": 77,
+      "hero_name": "Apollo",
+      "slot": 3
+    },
+    {
+      "id": 494112189,
+      "key": "ability_fencer_ultimate",
+      "name": "Itani Lo Sahn",
+      "hero_id": 77,
+      "hero_name": "Apollo",
+      "slot": 4
+    },
+    {
+      "id": 2603013853,
+      "key": "ability_deadpack_chargeblast",
+      "name": "Strix Salvo",
+      "hero_id": 78,
+      "hero_name": "Deadman Danny",
+      "slot": 1
+    },
+    {
+      "id": 1904698842,
+      "key": "ability_deadpack_rocketeer",
+      "name": "Chimera Mk1",
+      "hero_id": 78,
+      "hero_name": "Deadman Danny",
+      "slot": 2
+    },
+    {
+      "id": 374042410,
+      "key": "ability_deadpack_flamethrower",
+      "name": "Jettison Fuel",
+      "hero_id": 78,
+      "hero_name": "Deadman Danny",
+      "slot": 3
+    },
+    {
+      "id": 1026127931,
+      "key": "ability_deadpack_ultimate",
+      "name": "Close The Deal",
+      "hero_id": 78,
+      "hero_name": "Deadman Danny",
+      "slot": 4
+    },
+    {
+      "id": 3692321247,
+      "key": "ability_familiar_ability02",
+      "name": "Pillow Toss",
+      "hero_id": 79,
+      "hero_name": "Rem",
+      "slot": 1
+    },
+    {
+      "id": 1568845221,
+      "key": "ability_familiar_attach",
+      "name": "Tag Along",
+      "hero_id": 79,
+      "hero_name": "Rem",
+      "slot": 2
+    },
+    {
+      "id": 536278136,
+      "key": "ability_familiar_helpinghands",
+      "name": "Lil Helpers",
+      "hero_id": 79,
+      "hero_name": "Rem",
+      "slot": 3
+    },
+    {
+      "id": 2396527575,
+      "key": "ability_familiar_ability01",
+      "name": "Naptime",
+      "hero_id": 79,
+      "hero_name": "Rem",
+      "slot": 4
+    },
+    {
+      "id": 1385849824,
+      "key": "ability_werewolf_unloadgun",
+      "name": "Slam Fire",
+      "hero_id": 80,
+      "hero_name": "Silver",
+      "slot": 1
+    },
+    {
+      "id": 2717130900,
+      "key": "ability_werewolf_kickflip",
+      "name": "Boot Kick",
+      "hero_id": 80,
+      "hero_name": "Silver",
+      "slot": 2
+    },
+    {
+      "id": 3983754897,
+      "key": "ability_werewolf_netshot",
+      "name": "Entangling Bola",
+      "hero_id": 80,
+      "hero_name": "Silver",
+      "slot": 3
+    },
+    {
+      "id": 515791019,
+      "key": "ability_werewolf_transformation",
+      "name": "Lycan Curse",
+      "hero_id": 80,
+      "hero_name": "Silver",
+      "slot": 4
+    },
+    {
+      "id": 3443575800,
+      "key": "ability_unicorn_radiantblast",
+      "name": "Light Eater",
+      "hero_id": 81,
+      "hero_name": "Celeste",
+      "slot": 1
+    },
+    {
+      "id": 1950738949,
+      "key": "ability_unicorn_prismaticguard",
+      "name": "Dazzling Trick",
+      "hero_id": 81,
+      "hero_name": "Celeste",
+      "slot": 2
+    },
+    {
+      "id": 1011349580,
+      "key": "ability_unicorn_luminousstrike",
+      "name": "Radiant Daggers",
+      "hero_id": 81,
+      "hero_name": "Celeste",
+      "slot": 3
+    },
+    {
+      "id": 2590796390,
+      "key": "ability_unicorn_dazzlingorb",
+      "name": "Shining Wonder",
+      "hero_id": 81,
+      "hero_name": "Celeste",
+      "slot": 4
+    },
+    {
+      "id": 3002308408,
+      "key": "ability_ratking_scrap_grenade",
+      "name": "Scrap Grenade",
+      "hero_id": 84,
+      "hero_name": "Rat King",
+      "slot": 1
+    },
+    {
+      "id": 3681399397,
+      "key": "ability_ratking_ratnibble",
+      "name": "Rat Swarm",
+      "hero_id": 84,
+      "hero_name": "Rat King",
+      "slot": 2
+    },
+    {
+      "id": 690412829,
+      "key": "ability_ratking_ratarmor",
+      "name": "Royal Pestments",
+      "hero_id": 84,
+      "hero_name": "Rat King",
+      "slot": 3
+    },
+    {
+      "id": 1627989937,
+      "key": "ability_ratking_standard_bearer",
+      "name": "Rule, Ratannia!",
+      "hero_id": 84,
+      "hero_name": "Rat King",
+      "slot": 4
+    },
+    {
+      "id": 4011110259,
+      "key": "ability_chessmaster_throwbishop",
+      "name": "Setup Bishop",
+      "hero_id": 85,
+      "hero_name": "Solomon",
+      "slot": 1
+    },
+    {
+      "id": 4180486641,
+      "key": "ability_chessmaster_knightbuff",
+      "name": "Kingside Knight",
+      "hero_id": 85,
+      "hero_name": "Solomon",
+      "slot": 2
+    },
+    {
+      "id": 2424652896,
+      "key": "ability_chessmaster_forkpiece",
+      "name": "Rook Battery",
+      "hero_id": 85,
+      "hero_name": "Solomon",
+      "slot": 3
+    },
+    {
+      "id": 1389230689,
+      "key": "ability_chessmaster_queen",
+      "name": "Develop Queen",
+      "hero_id": 85,
+      "hero_name": "Solomon",
+      "slot": 4
+    },
+    {
+      "id": 267712790,
+      "key": "ability_nurse_leech_therapy",
+      "name": "Leech Therapy",
+      "hero_id": 87,
+      "hero_name": "Nurse Harrow",
+      "slot": 1
+    },
+    {
+      "id": 3621314027,
+      "key": "ability_nurse_adrenaline_rush",
+      "name": "Wretched Vapors",
+      "hero_id": 87,
+      "hero_name": "Nurse Harrow",
+      "slot": 2
+    },
+    {
+      "id": 683490631,
+      "key": "ability_nurse_healing_needles",
+      "name": "Healing Needles",
+      "hero_id": 87,
+      "hero_name": "Nurse Harrow",
+      "slot": 3
+    },
+    {
+      "id": 3427093887,
+      "key": "ability_nurse_fear",
+      "name": "Lurking Terrors",
+      "hero_id": 87,
+      "hero_name": "Nurse Harrow",
+      "slot": 4
+    }
+  ],
+  "items": [
+    {
+      "id": 3776945997,
+      "key": "upgrade_extra_charge",
+      "name": "Extra Charge",
+      "slot": "spirit",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 968099481,
+      "key": "upgrade_improved_spirit",
+      "name": "Extra Spirit",
+      "slot": "spirit",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2462046703,
+      "key": "upgrade_goose_egg",
+      "name": "Golden Goose Egg",
+      "slot": "spirit",
+      "tier": 1,
+      "cost": 800,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1998374645,
+      "key": "upgrade_magic_burst",
+      "name": "Mystic Burst",
+      "slot": "spirit",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 754480263,
+      "key": "upgrade_magic_reach",
+      "name": "Mystic Expansion",
+      "slot": "spirit",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": true,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1439347412,
+      "key": "upgrade_mystic_regeneration",
+      "name": "Mystic Regeneration",
+      "slot": "spirit",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2922054143,
+      "key": "upgrade_withering_whip",
+      "name": "Rusted Barrel",
+      "slot": "spirit",
+      "tier": 1,
+      "cost": 800,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 465043967,
+      "key": "upgrade_acolytes_glove",
+      "name": "Spirit Strike",
+      "slot": "spirit",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3633614685,
+      "key": "upgrade_health",
+      "name": "Extra Health",
+      "slot": "vitality",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2829638276,
+      "key": "upgrade_endurance",
+      "name": "Extra Regen",
+      "slot": "vitality",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 4139877411,
+      "key": "upgrade_improved_stamina",
+      "name": "Extra Stamina",
+      "slot": "vitality",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1672893796,
+      "key": "upgrade_grit",
+      "name": "Grit",
+      "slot": "vitality",
+      "tier": 1,
+      "cost": 800,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1710079648,
+      "key": "upgrade_health_stimpak",
+      "name": "Healing Rite",
+      "slot": "vitality",
+      "tier": 1,
+      "cost": 800,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1437614329,
+      "key": "upgrade_lifestrike_gauntlets",
+      "name": "Melee Lifesteal",
+      "slot": "vitality",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 4204808176,
+      "key": "upgrade_melee_rebuttal",
+      "name": "Rebuttal",
+      "slot": "vitality",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3399065363,
+      "key": "upgrade_sprint_booster",
+      "name": "Sprint Boots",
+      "slot": "vitality",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1342610602,
+      "key": "upgrade_close_range",
+      "name": "Close Quarters",
+      "slot": "weapon",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1548066885,
+      "key": "upgrade_clip_size",
+      "name": "Extended Magazine",
+      "slot": "weapon",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2010028405,
+      "key": "upgrade_headshot_booster",
+      "name": "Headshot Booster",
+      "slot": "weapon",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3077079169,
+      "key": "upgrade_high_velocity_mag",
+      "name": "High-Velocity Rounds",
+      "slot": "weapon",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1009965641,
+      "key": "upgrade_non_player_bonus",
+      "name": "Monster Rounds",
+      "slot": "weapon",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 668299740,
+      "key": "upgrade_rapid_rounds",
+      "name": "Rapid Rounds",
+      "slot": "weapon",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3862866912,
+      "key": "upgrade_medic_bullets",
+      "name": "Restorative Shot",
+      "slot": "weapon",
+      "tier": 1,
+      "cost": 800,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1150006784,
+      "key": "upgrade_arcane_surge",
+      "name": "Arcane Surge",
+      "slot": "spirit",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_improved_stamina"
+      ]
+    },
+    {
+      "id": 2971868509,
+      "key": "upgrade_bullet_resist_shredder",
+      "name": "Bullet Resist Shredder",
+      "slot": "spirit",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1976391348,
+      "key": "upgrade_cold_front",
+      "name": "Cold Front",
+      "slot": "spirit",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 380806748,
+      "key": "upgrade_magic_tempo",
+      "name": "Compress Cooldown",
+      "slot": "spirit",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": true,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2951612397,
+      "key": "upgrade_arcane_extension",
+      "name": "Duration Extender",
+      "slot": "spirit",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": true,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 7409189,
+      "key": "upgrade_soaring_spirit",
+      "name": "Improved Spirit",
+      "slot": "spirit",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_improved_spirit"
+      ]
+    },
+    {
+      "id": 1102081447,
+      "key": "upgrade_magic_slow",
+      "name": "Mystic Slow",
+      "slot": "spirit",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2081037738,
+      "key": "upgrade_magic_vulnerability",
+      "name": "Mystic Vulnerability",
+      "slot": "spirit",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 84321454,
+      "key": "upgrade_quick_silver",
+      "name": "Quicksilver Reload",
+      "slot": "spirit",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": true,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1813726886,
+      "key": "upgrade_containment",
+      "name": "Slowing Hex",
+      "slot": "spirit",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1219329868,
+      "key": "upgrade_spirit_sap",
+      "name": "Spirit Sap",
+      "slot": "spirit",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1925087134,
+      "key": "upgrade_suppressor",
+      "name": "Suppressor",
+      "slot": "spirit",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1235347618,
+      "key": "upgrade_regenerating_bullet_shield",
+      "name": "Battle Vest",
+      "slot": "vitality",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 499683006,
+      "key": "upgrade_vampire",
+      "name": "Bullet Lifesteal",
+      "slot": "vitality",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1047818222,
+      "key": "upgrade_debuff_reducer",
+      "name": "Debuff Reducer",
+      "slot": "vitality",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3970837787,
+      "key": "upgrade_magic_shield",
+      "name": "Enchanter's Emblem",
+      "slot": "vitality",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2447176615,
+      "key": "upgrade_cardio_calibrator",
+      "name": "Enduring Speed",
+      "slot": "vitality",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_sprint_booster"
+      ]
+    },
+    {
+      "id": 857669956,
+      "key": "upgrade_guardian_ward",
+      "name": "Guardian Ward",
+      "slot": "vitality",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_grit"
+      ]
+    },
+    {
+      "id": 2603935618,
+      "key": "upgrade_healbane",
+      "name": "Healbane",
+      "slot": "vitality",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2566692615,
+      "key": "upgrade_healing_booster",
+      "name": "Healing Booster",
+      "slot": "vitality",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1644605047,
+      "key": "upgrade_vex_barrier",
+      "name": "Reactive Barrier",
+      "slot": "vitality",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_grit"
+      ]
+    },
+    {
+      "id": 2059712766,
+      "key": "upgrade_restorative_locket",
+      "name": "Restorative Locket",
+      "slot": "vitality",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3361075077,
+      "key": "upgrade_return_fire",
+      "name": "Return Fire",
+      "slot": "vitality",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 876563814,
+      "key": "upgrade_health_stealing_magic",
+      "name": "Spirit Lifesteal",
+      "slot": "vitality",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 112198670,
+      "key": "upgrade_spirit_bubble",
+      "name": "Spirit Shielding",
+      "slot": "vitality",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_grit"
+      ]
+    },
+    {
+      "id": 3074274290,
+      "key": "upgrade_trophy_collector",
+      "name": "Trophy Collector",
+      "slot": "vitality",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_sprint_booster"
+      ]
+    },
+    {
+      "id": 805079544,
+      "key": "upgrade_weapon_shielding",
+      "name": "Weapon Shielding",
+      "slot": "vitality",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_grit"
+      ]
+    },
+    {
+      "id": 381961617,
+      "key": "upgrade_active_reload",
+      "name": "Active Reload",
+      "slot": "weapon",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3403085434,
+      "key": "upgrade_fleetfoot_boots",
+      "name": "Fleetfoot",
+      "slot": "weapon",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2407033488,
+      "key": "upgrade_intensifying_clip",
+      "name": "Intensifying Magazine",
+      "slot": "weapon",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3977876567,
+      "key": "upgrade_kinetic_sash",
+      "name": "Kinetic Dash",
+      "slot": "weapon",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_improved_stamina"
+      ]
+    },
+    {
+      "id": 3331811235,
+      "key": "upgrade_long_range",
+      "name": "Long Range",
+      "slot": "weapon",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 26002154,
+      "key": "upgrade_melee_charge",
+      "name": "Melee Charge",
+      "slot": "weapon",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 395867183,
+      "key": "upgrade_crackshot",
+      "name": "Mystic Shot",
+      "slot": "weapon",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2064029594,
+      "key": "upgrade_pristine_emblem",
+      "name": "Opening Rounds",
+      "slot": "weapon",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_high_velocity_mag"
+      ]
+    },
+    {
+      "id": 1763073141,
+      "key": "upgrade_rechargingbullets",
+      "name": "Recharging Rush",
+      "slot": "weapon",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 393974127,
+      "key": "upgrade_slowing_bullets",
+      "name": "Slowing Bullets",
+      "slot": "weapon",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1144549437,
+      "key": "upgrade_tech_defense_shredders",
+      "name": "Spirit Shredder",
+      "slot": "weapon",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3647584222,
+      "key": "upgrade_split_shot",
+      "name": "Split Shot",
+      "slot": "weapon",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 98582110,
+      "key": "upgrade_weapon_backstabber",
+      "name": "Stalker",
+      "slot": "weapon",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 4104549924,
+      "key": "upgrade_blitz_bullets",
+      "name": "Swift Striker",
+      "slot": "weapon",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_rapid_rounds"
+      ]
+    },
+    {
+      "id": 2356412290,
+      "key": "upgrade_titan_round",
+      "name": "Titanic Magazine",
+      "slot": "weapon",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_clip_size"
+      ]
+    },
+    {
+      "id": 1770441818,
+      "key": "upgrade_headshot_booster2",
+      "name": "Weakening Headshot",
+      "slot": "weapon",
+      "tier": 2,
+      "cost": 1600,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3144988365,
+      "key": "upgrade_rupture",
+      "name": "Decay",
+      "slot": "spirit",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2061878743,
+      "key": "upgrade_greater_withering_whip",
+      "name": "Disarming Hex",
+      "slot": "spirit",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_withering_whip"
+      ]
+    },
+    {
+      "id": 1193964439,
+      "key": "upgrade_tech_range",
+      "name": "Greater Expansion",
+      "slot": "spirit",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_magic_reach"
+      ]
+    },
+    {
+      "id": 1254091416,
+      "key": "upgrade_target_stun",
+      "name": "Knockdown",
+      "slot": "spirit",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2947183272,
+      "key": "upgrade_resonant_healing",
+      "name": "Radiant Regeneration",
+      "slot": "spirit",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_mystic_regeneration"
+      ]
+    },
+    {
+      "id": 787198704,
+      "key": "upgrade_rapid_recharge",
+      "name": "Rapid Recharge",
+      "slot": "spirit",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_extra_charge"
+      ]
+    },
+    {
+      "id": 619484391,
+      "key": "upgrade_targeted_silence",
+      "name": "Silence Wave",
+      "slot": "spirit",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3190916303,
+      "key": "upgrade_spirit_snatch",
+      "name": "Spirit Snatch",
+      "slot": "spirit",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_acolytes_glove"
+      ]
+    },
+    {
+      "id": 3261353684,
+      "key": "upgrade_cooldown_reduction",
+      "name": "Superior Cooldown",
+      "slot": "spirit",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_magic_tempo"
+      ]
+    },
+    {
+      "id": 2717651715,
+      "key": "upgrade_imbued_duration_extender",
+      "name": "Superior Duration",
+      "slot": "spirit",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_arcane_extension"
+      ]
+    },
+    {
+      "id": 1292979587,
+      "key": "upgrade_magic_storm",
+      "name": "Surge of Power",
+      "slot": "spirit",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": true,
+      "shop_available": true,
+      "components": [
+        "upgrade_improved_spirit"
+      ]
+    },
+    {
+      "id": 2121044373,
+      "key": "upgrade_magic_shock",
+      "name": "Tankbuster",
+      "slot": "spirit",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_magic_burst"
+      ]
+    },
+    {
+      "id": 395944548,
+      "key": "upgrade_tech_damage_pulse",
+      "name": "Torment Pulse",
+      "slot": "spirit",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3140772621,
+      "key": "upgrade_improved_bullet_armor",
+      "name": "Bullet Resilience",
+      "slot": "vitality",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1414025773,
+      "key": "upgrade_counterspell",
+      "name": "Counterspell",
+      "slot": "vitality",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3731635960,
+      "key": "upgrade_reduce_debuff_duration",
+      "name": "Dispel Magic",
+      "slot": "vitality",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3585132399,
+      "key": "upgrade_chonky",
+      "name": "Fortitude",
+      "slot": "vitality",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_health"
+      ]
+    },
+    {
+      "id": 1409190604,
+      "key": "upgrade_fury_trance",
+      "name": "Fury Trance",
+      "slot": "vitality",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_vampire"
+      ]
+    },
+    {
+      "id": 2956256701,
+      "key": "upgrade_health_nova",
+      "name": "Healing Nova",
+      "slot": "vitality",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_health_stimpak"
+      ]
+    },
+    {
+      "id": 1252627263,
+      "key": "upgrade_boxing_glove",
+      "name": "Lifestrike",
+      "slot": "vitality",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_lifestrike_gauntlets"
+      ]
+    },
+    {
+      "id": 600033864,
+      "key": "upgrade_rocket_booster",
+      "name": "Majestic Leap",
+      "slot": "vitality",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1378931225,
+      "key": "upgrade_metal_skin",
+      "name": "Metal Skin",
+      "slot": "vitality",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1804594021,
+      "key": "upgrade_rescue_beam",
+      "name": "Rescue Beam",
+      "slot": "vitality",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_health_stimpak"
+      ]
+    },
+    {
+      "id": 2163598980,
+      "key": "upgrade_tech_purge",
+      "name": "Spirit Resilience",
+      "slot": "vitality",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 334300056,
+      "key": "upgrade_superior_stamina",
+      "name": "Stamina Mastery",
+      "slot": "vitality",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_improved_stamina"
+      ]
+    },
+    {
+      "id": 865958998,
+      "key": "upgrade_veil_walker",
+      "name": "Veil Walker",
+      "slot": "vitality",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3270001687,
+      "key": "upgrade_warp_stone",
+      "name": "Warp Stone",
+      "slot": "vitality",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1932939246,
+      "key": "upgrade_thermal_detonator",
+      "name": "Alchemical Fire",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3294954488,
+      "key": "upgrade_bulletshredimbue",
+      "name": "Ballistic Enchantment",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": true,
+      "shop_available": true,
+      "components": [
+        "upgrade_magic_reach"
+      ]
+    },
+    {
+      "id": 1414319208,
+      "key": "upgrade_berserker",
+      "name": "Berserker",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 989206714,
+      "key": "upgrade_blood_tribute",
+      "name": "Blood Tribute",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2739107182,
+      "key": "upgrade_burst_fire",
+      "name": "Burst Fire",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_rapid_rounds"
+      ]
+    },
+    {
+      "id": 709540378,
+      "key": "upgrade_non_player_bonus_sacrifice",
+      "name": "Cultist Sacrifice",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_non_player_bonus"
+      ]
+    },
+    {
+      "id": 2463960640,
+      "key": "upgrade_reinforcing_casings",
+      "name": "Escalating Resilience",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_clip_size"
+      ]
+    },
+    {
+      "id": 690458959,
+      "key": "upgrade_express_shot",
+      "name": "Express Shot",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_high_velocity_mag"
+      ]
+    },
+    {
+      "id": 4053935515,
+      "key": "upgrade_headhunter",
+      "name": "Headhunter",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_headshot_booster"
+      ]
+    },
+    {
+      "id": 2108215830,
+      "key": "upgrade_dps_aura",
+      "name": "Heroic Aura",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2678489038,
+      "key": "upgrade_hollow_point_rounds",
+      "name": "Hollow Point",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2481177645,
+      "key": "upgrade_bullet_armor_reduction_aura",
+      "name": "Hunter's Aura",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2095565695,
+      "key": "upgrade_close_quarter_combat",
+      "name": "Point Blank",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_close_range"
+      ]
+    },
+    {
+      "id": 1798666702,
+      "key": "upgrade_cloaking_device_active",
+      "name": "Shadow Weave",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_sprint_booster"
+      ]
+    },
+    {
+      "id": 2152872419,
+      "key": "upgrade_sharpshooter",
+      "name": "Sharpshooter",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_long_range",
+        "upgrade_high_velocity_mag"
+      ]
+    },
+    {
+      "id": 4075861416,
+      "key": "upgrade_spellslinger_headshots",
+      "name": "Spirit Rend",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_tech_defense_shredders"
+      ]
+    },
+    {
+      "id": 811521119,
+      "key": "upgrade_chain_lightning",
+      "name": "Tesla Bullets",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3696726732,
+      "key": "upgrade_toxic_bullets",
+      "name": "Toxic Bullets",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3791587546,
+      "key": "upgrade_weighted_shots",
+      "name": "Weighted Shots",
+      "slot": "weapon",
+      "tier": 3,
+      "cost": 3200,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_slowing_bullets"
+      ]
+    },
+    {
+      "id": 3812615317,
+      "key": "upgrade_arctic_blast",
+      "name": "Arctic Blast",
+      "slot": "spirit",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_cold_front"
+      ]
+    },
+    {
+      "id": 2519598785,
+      "key": "upgrade_boundless_spirit",
+      "name": "Boundless Spirit",
+      "slot": "spirit",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_soaring_spirit"
+      ]
+    },
+    {
+      "id": 2617435668,
+      "key": "upgrade_glitch",
+      "name": "Cursed Relic",
+      "slot": "spirit",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 630839635,
+      "key": "upgrade_ability_power_shard",
+      "name": "Echo Shard",
+      "slot": "spirit",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": true,
+      "is_imbue": true,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3005970438,
+      "key": "upgrade_escalating_exposure",
+      "name": "Escalating Exposure",
+      "slot": "spirit",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_magic_vulnerability"
+      ]
+    },
+    {
+      "id": 2533252781,
+      "key": "upgrade_self_bubble",
+      "name": "Ethereal Shift",
+      "slot": "spirit",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2142980412,
+      "key": "upgrade_focus_lens",
+      "name": "Focus Lens",
+      "slot": "spirit",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_spirit_sap"
+      ]
+    },
+    {
+      "id": 493591231,
+      "key": "upgrade_ultimate_burst",
+      "name": "Lightning Scroll",
+      "slot": "spirit",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_magic_slow"
+      ]
+    },
+    {
+      "id": 2800629741,
+      "key": "upgrade_magic_carpet",
+      "name": "Magic Carpet",
+      "slot": "spirit",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3919289022,
+      "key": "upgrade_ethereal_bullets",
+      "name": "Mercurial Magnum",
+      "slot": "spirit",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": true,
+      "shop_available": true,
+      "components": [
+        "upgrade_quick_silver"
+      ]
+    },
+    {
+      "id": 3577481646,
+      "key": "upgrade_mystic_reverb",
+      "name": "Mystic Reverb",
+      "slot": "spirit",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": true,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 677738769,
+      "key": "upgrade_ability_refresher",
+      "name": "Refresher",
+      "slot": "spirit",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2417568017,
+      "key": "upgrade_discord",
+      "name": "Scourge",
+      "slot": "spirit",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 343572757,
+      "key": "upgrade_spirit_burn",
+      "name": "Spirit Burn",
+      "slot": "spirit",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 915014646,
+      "key": "upgrade_transcendent_cooldown",
+      "name": "Transcendent Cooldown",
+      "slot": "spirit",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_cooldown_reduction"
+      ]
+    },
+    {
+      "id": 1152158042,
+      "key": "upgrade_aoe_root",
+      "name": "Vortex Web",
+      "slot": "spirit",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_containment"
+      ]
+    },
+    {
+      "id": 3361811174,
+      "key": "upgrade_cheat_death",
+      "name": "Cheat Death",
+      "slot": "vitality",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2407781327,
+      "key": "upgrade_colossus",
+      "name": "Colossus",
+      "slot": "vitality",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_health"
+      ]
+    },
+    {
+      "id": 1662311306,
+      "key": "upgrade_divine_barrier",
+      "name": "Divine Barrier",
+      "slot": "vitality",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_guardian_ward"
+      ]
+    },
+    {
+      "id": 2820116164,
+      "key": "upgrade_diviners_kevlar",
+      "name": "Diviner's Kevlar",
+      "slot": "vitality",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1427630806,
+      "key": "upgrade_healbuff",
+      "name": "Healing Tempo",
+      "slot": "vitality",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_healing_booster"
+      ]
+    },
+    {
+      "id": 951866250,
+      "key": "upgrade_auto_cleanse",
+      "name": "Indomitable",
+      "slot": "vitality",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_vex_barrier"
+      ]
+    },
+    {
+      "id": 1797283378,
+      "key": "upgrade_infuser",
+      "name": "Infuser",
+      "slot": "vitality",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_health_stealing_magic"
+      ]
+    },
+    {
+      "id": 2037039379,
+      "key": "upgrade_inhibitor",
+      "name": "Inhibitor",
+      "slot": "vitality",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1250307611,
+      "key": "upgrade_juggernaut",
+      "name": "Juggernaut",
+      "slot": "vitality",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_cardio_calibrator"
+      ]
+    },
+    {
+      "id": 865846625,
+      "key": "upgrade_damage_recycler",
+      "name": "Leech",
+      "slot": "vitality",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_vampire",
+        "upgrade_health_stealing_magic"
+      ]
+    },
+    {
+      "id": 1371725689,
+      "key": "upgrade_phantom_strike",
+      "name": "Phantom Strike",
+      "slot": "vitality",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 3491236900,
+      "key": "upgrade_deflecting_armor",
+      "name": "Plated Armor",
+      "slot": "vitality",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1282141666,
+      "key": "upgrade_siphon_bullets",
+      "name": "Siphon Bullets",
+      "slot": "vitality",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1955841979,
+      "key": "upgrade_spellbreaker",
+      "name": "Spellbreaker",
+      "slot": "vitality",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_debuff_reducer"
+      ]
+    },
+    {
+      "id": 3357231760,
+      "key": "upgrade_unstoppable",
+      "name": "Unstoppable",
+      "slot": "vitality",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_debuff_reducer"
+      ]
+    },
+    {
+      "id": 1055679805,
+      "key": "upgrade_surging_power",
+      "name": "Vampiric Burst",
+      "slot": "vitality",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_vampire"
+      ]
+    },
+    {
+      "id": 3028234315,
+      "key": "upgrade_absorbing_armor",
+      "name": "Witchmail",
+      "slot": "vitality",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 673001892,
+      "key": "upgrade_aprounds",
+      "name": "Armor Piercer",
+      "slot": "weapon",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_high_velocity_mag"
+      ]
+    },
+    {
+      "id": 710436191,
+      "key": "upgrade_capacitor",
+      "name": "Capacitor",
+      "slot": "weapon",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_chain_lightning"
+      ]
+    },
+    {
+      "id": 3884003354,
+      "key": "upgrade_banshee_slugs",
+      "name": "Crippling Headshot",
+      "slot": "weapon",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_headshot_booster2"
+      ]
+    },
+    {
+      "id": 800008313,
+      "key": "upgrade_crushing_fists",
+      "name": "Crushing Fists",
+      "slot": "weapon",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_melee_charge"
+      ]
+    },
+    {
+      "id": 339443430,
+      "key": "upgrade_fervor",
+      "name": "Frenzy",
+      "slot": "weapon",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 365620721,
+      "key": "upgrade_glass_cannon",
+      "name": "Glass Cannon",
+      "slot": "weapon",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1396247347,
+      "key": "upgrade_critshot",
+      "name": "Lucky Shot",
+      "slot": "weapon",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2480592370,
+      "key": "upgrade_ricochet",
+      "name": "Ricochet",
+      "slot": "weapon",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 1113837674,
+      "key": "upgrade_proc_silence",
+      "name": "Silencer",
+      "slot": "weapon",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2221211450,
+      "key": "upgrade_enchanted_holsters",
+      "name": "Spellslinger",
+      "slot": "weapon",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": []
+    },
+    {
+      "id": 2226497419,
+      "key": "upgrade_tech_overflow",
+      "name": "Spiritual Overflow",
+      "slot": "weapon",
+      "tier": 4,
+      "cost": 6400,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": true,
+      "components": [
+        "upgrade_health_stealing_magic"
+      ]
+    },
+    {
+      "id": 2068250483,
+      "key": "upgrade_shivas_bracelet",
+      "name": "Frostbite Charm",
+      "slot": "spirit",
+      "tier": 5,
+      "cost": 0,
+      "is_active": false,
+      "is_imbue": true,
+      "shop_available": false,
+      "components": []
+    },
+    {
+      "id": 4050602737,
+      "key": "upgrade_patrons_blessing",
+      "name": "Mystic Conduit",
+      "slot": "spirit",
+      "tier": 5,
+      "cost": 0,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": false,
+      "components": []
+    },
+    {
+      "id": 2054088113,
+      "key": "upgrade_mystical_piano",
+      "name": "Mystical Piano",
+      "slot": "spirit",
+      "tier": 5,
+      "cost": 0,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": false,
+      "components": []
+    },
+    {
+      "id": 424779525,
+      "key": "upgrade_omnicharge_pendant",
+      "name": "Omnicharge Signet",
+      "slot": "spirit",
+      "tier": 5,
+      "cost": 0,
+      "is_active": false,
+      "is_imbue": true,
+      "shop_available": false,
+      "components": []
+    },
+    {
+      "id": 1132564516,
+      "key": "upgrade_prism_blast",
+      "name": "Prism Blast",
+      "slot": "spirit",
+      "tier": 5,
+      "cost": 0,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": false,
+      "components": []
+    },
+    {
+      "id": 4121584236,
+      "key": "upgrade_shrink_ray",
+      "name": "Shrink Ray",
+      "slot": "spirit",
+      "tier": 5,
+      "cost": 0,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": false,
+      "components": []
+    },
+    {
+      "id": 1558545403,
+      "key": "upgrade_unstable_concoction",
+      "name": "Unstable Concoction",
+      "slot": "spirit",
+      "tier": 5,
+      "cost": 0,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": false,
+      "components": []
+    },
+    {
+      "id": 3729138568,
+      "key": "upgrade_celestial_guidance",
+      "name": "Celestial Blessing",
+      "slot": "vitality",
+      "tier": 5,
+      "cost": 0,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": false,
+      "components": []
+    },
+    {
+      "id": 3523480953,
+      "key": "upgrade_cloak_of_opportunity",
+      "name": "Cloak of Opportunity",
+      "slot": "vitality",
+      "tier": 5,
+      "cost": 0,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": false,
+      "components": []
+    },
+    {
+      "id": 1825399334,
+      "key": "upgrade_electric_slippers",
+      "name": "Electric Slippers",
+      "slot": "vitality",
+      "tier": 5,
+      "cost": 0,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": false,
+      "components": []
+    },
+    {
+      "id": 230297145,
+      "key": "upgrade_eternal_gift",
+      "name": "Eternal Gift",
+      "slot": "vitality",
+      "tier": 5,
+      "cost": 0,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": false,
+      "components": []
+    },
+    {
+      "id": 3949773228,
+      "key": "upgrade_nullification_aura",
+      "name": "Nullification Burst",
+      "slot": "vitality",
+      "tier": 5,
+      "cost": 0,
+      "is_active": true,
+      "is_imbue": false,
+      "shop_available": false,
+      "components": []
+    },
+    {
+      "id": 1736094134,
+      "key": "upgrade_icarus_wings",
+      "name": "Seraphim Wings",
+      "slot": "vitality",
+      "tier": 5,
+      "cost": 0,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": false,
+      "components": []
+    },
+    {
+      "id": 2319629810,
+      "key": "upgrade_shadow_strike",
+      "name": "Shadow Strike",
+      "slot": "vitality",
+      "tier": 5,
+      "cost": 0,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": false,
+      "components": []
+    },
+    {
+      "id": 3568217437,
+      "key": "upgrade_eldritch_shot",
+      "name": "Haunting Shot",
+      "slot": "weapon",
+      "tier": 5,
+      "cost": 0,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": false,
+      "components": []
+    },
+    {
+      "id": 3269957497,
+      "key": "upgrade_infinite_rounds",
+      "name": "Infinite Rounds",
+      "slot": "weapon",
+      "tier": 5,
+      "cost": 0,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": false,
+      "components": []
+    },
+    {
+      "id": 64550694,
+      "key": "upgrade_runed_gauntlets",
+      "name": "Runed Gauntlets",
+      "slot": "weapon",
+      "tier": 5,
+      "cost": 0,
+      "is_active": false,
+      "is_imbue": false,
+      "shop_available": false,
+      "components": []
+    }
+  ],
+  "tags": [
+    {
+      "id": 4216803923,
+      "key": "citadel_build_tag_crowd_control",
+      "name": "Crowd Control"
+    },
+    {
+      "id": 2592289373,
+      "key": "citadel_build_tag_damage",
+      "name": "Damage"
+    },
+    {
+      "id": 255841590,
+      "key": "citadel_build_tag_debuff",
+      "name": "Debuff"
+    },
+    {
+      "id": 3797987367,
+      "key": "citadel_build_tag_complexity_3",
+      "name": "For Advanced Players"
+    },
+    {
+      "id": 1150155374,
+      "key": "citadel_build_tag_complexity_2",
+      "name": "For Intermediate Players"
+    },
+    {
+      "id": 1052421347,
+      "key": "citadel_build_tag_complexity_1",
+      "name": "For New Players"
+    },
+    {
+      "id": 2579669585,
+      "key": "citadel_build_tag_headshots",
+      "name": "Headshots"
+    },
+    {
+      "id": 38758251,
+      "key": "citadel_build_tag_healing",
+      "name": "Healing"
+    },
+    {
+      "id": 3401565923,
+      "key": "citadel_build_tag_melee",
+      "name": "Melee"
+    },
+    {
+      "id": 3238474489,
+      "key": "citadel_build_tag_mobility",
+      "name": "Mobility"
+    },
+    {
+      "id": 36498494,
+      "key": "citadel_build_tag_spirit",
+      "name": "Spirit"
+    },
+    {
+      "id": 953263904,
+      "key": "citadel_build_tag_utility",
+      "name": "Utility"
+    },
+    {
+      "id": 4213205702,
+      "key": "citadel_build_tag_vitality",
+      "name": "Vitality"
+    },
+    {
+      "id": 47026193,
+      "key": "citadel_build_tag_weapon",
+      "name": "Weapon"
+    }
+  ],
+  "aliases": {
+    "debuff remover": "Dispel Magic",
+    "curse": "Cursed Relic"
+  }
+}

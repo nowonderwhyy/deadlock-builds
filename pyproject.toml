@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "deadlock-builds"
+version = "1.0.0"
+description = "Encode, decode, validate, and look up Valve Deadlock hero builds and KLUv clipboard share codes."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "keyvalues3>=0.7",
+    "mcp>=2.0.0",
+    "protobuf>=5.0.0",
+    "zstandard>=0.23.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+deadlock-builds = "deadlock_builds.cli:main"
+deadlock-builds-mcp = "deadlock_builds.mcp_server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/deadlock_builds"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

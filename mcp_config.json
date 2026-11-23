@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "deadlock-builds-mcp": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--offline",
+        "--no-sync",
+        "--directory",
+        "${PLUGIN_ROOT}",
+        "deadlock-builds-mcp"
+      ],
+      "env": {
+        "DEADLOCK_BUILDS_DATA_DIR": "${PLUGIN_DATA}"
+      },
+      "tools": {
+        "encode_deadlock_build": { "eager": true },
+        "decode_deadlock_build": { "eager": true },
+        "validate_deadlock_build": { "eager": true },
+        "lookup_deadlock_entities": { "eager": true }
+      }
+    }
+  }
+}
